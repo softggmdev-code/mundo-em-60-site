@@ -4,9 +4,9 @@ Site institucional estático do Mundo em 60 Studio. As quatro páginas são `ind
 
 ## Publicação
 
-Destino previsto: `softggmdev-code/mundo-em-60-site`, em GitHub Pages. Publique a raiz do branch `main` e use HTTPS. Os caminhos relativos funcionam no subdiretório do projeto.
+O GitHub Pages publica este site a partir da raiz do branch `main`, com HTTPS obrigatório. Os caminhos relativos funcionam no subdiretório do projeto.
 
-| Página | Endereço após a publicação |
+| Página | URL oficial |
 | --- | --- |
 | Início | https://softggmdev-code.github.io/mundo-em-60-site/ |
 | Termos de Serviço | https://softggmdev-code.github.io/mundo-em-60-site/termos.html |
@@ -15,7 +15,7 @@ Destino previsto: `softggmdev-code/mundo-em-60-site`, em GitHub Pages. Publique 
 
 ## Revisão do TikTok
 
-- Use as URLs acima depois de validar que abrem publicamente por HTTPS. A página inicial exibe links para os termos e a política sem abrir menu. Os textos legais estão marcados como em revisão até serem aprovados pelo responsável.
+- Use as URLs públicas acima no cadastro do app. A página inicial exibe links para os termos e a política sem abrir menu.
 - Para verificar a propriedade das URLs no portal, use o prefixo HTTPS quando aplicável. Publique o arquivo de assinatura fornecido pelo TikTok no caminho que o portal indicar e confira se esse endereço está acessível.
 - Na primeira revisão, grave o fluxo real no sandbox do TikTok. Mostre a autorização e as telas da integração com os escopos usados. Para um app web, o domínio no vídeo deve corresponder ao site informado. A documentação do TikTok restringe apps de uso privado ou pessoal.
 - Solicite somente os escopos que têm uso demonstrável. O acesso a métricas dos vídeos usa `video.list`, e métricas do perfil como seguidores usam `user.info.stats`. Justifique `user.info.profile` apenas se o painel usar informações adicionais do perfil.
